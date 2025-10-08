@@ -1,0 +1,315 @@
+
+
+.logo {
+  display: inline-block;
+  transform: scale(5);
+  transition: transform 0.3s ease;
+}
+.logo img {
+  height: 1rem; 
+  padding-bottom: 5px;
+  padding-left: 10px;
+}
+.logoname{
+  height: 44px;
+  padding-left: 52px;
+}
+@media (max-width: 991px) {
+  .logoname{
+    height: 44px;
+    padding-right: 20em;
+  }
+}
+@media (max-width: 767px) {
+  .logoname{
+    padding-right: 8em;
+  }
+}
+@media (max-width: 527px) {
+  .logoname{
+    padding-right: 0em;
+    font-size: 10px;
+  }
+}
+
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 9999;
+  width: 100%;
+  height: 100%;
+  overflow: auto;
+  background-color: rgba(0, 0, 0, 0.7);
+  justify-content: center;
+  align-items: center;
+  animation: fadeIn 0.3s;
+}
+.modal-content {
+  background-color: rgb(247, 242, 236);
+  margin: 20px;
+  padding: 30px;
+  border-radius: 20px;
+  max-width: 500px;
+  width: 100%;
+  display: flex;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+  position: relative;
+  animation: slideIn 0.3s;
+}
+.close {
+position: absolute;
+top: 15px;
+right: 20px;
+font-size: 24px;
+cursor: pointer;
+color: #999;
+}
+.close:hover {
+color: #333;
+}
+@keyframes fadeIn {
+from {opacity: 0;}
+to {opacity: 1;}
+}
+@keyframes slideIn {
+from {transform: translateY(-50px); opacity: 0;}
+to {transform: translateY(0); opacity: 1;}
+}
+
+.open-modal-btn {
+  min-height: auto;
+margin: 0px auto;
+display: block;
+padding: 21px 44px;
+font-size: 18px;
+background-color: #ff7735;
+color: #000000;
+border: none;
+border-radius: 8px;
+cursor: pointer;
+transition: background-color 0.3s;
+}
+.open-modal-btn:hover {
+  padding: 22px 45px;
+}
+
+#contactForm {
+display: flex;
+flex-direction: column;
+}
+#contactForm label {
+margin-top: 10px;
+margin-bottom: 5px;
+font-weight: bold;
+}
+#contactForm input[type="text"],
+#contactForm input[type="tel"] {
+  padding: 10px;
+  border: 1px solid #bfbfbf;
+  border-radius: 22px;
+}
+
+.checkbox-container {
+  margin-top: 10px;
+  display: flex;
+  align-items: center;
+}
+
+.checkbox-container input[type="checkbox"] {
+  appearance: none; 
+  width: 34px;
+  height: 25px;
+  border: 2px solid #ccc;
+  border-radius: 4px;
+  cursor: pointer;
+  position: relative;
+  transition: all 0.2s ease;
+  margin-right: 10px;
+}
+
+.checkbox-container input[type="checkbox"]:checked {
+  background-color: #4CAF50; 
+  border-color: #4CAF50;
+}
+
+.checkbox-container input[type="checkbox"]:checked::after {
+  content: "";
+  position: absolute;
+  top: 1px;
+  left: 8px;
+  width: 8px;
+  height: 16px;
+  border: solid white;
+  border-width: 0 3px 3px 0;
+  transform: rotate(45deg);
+}
+
+@media (max-width: 768px) {
+  .checkbox-container input[type="checkbox"] {
+    width: 28px;
+    height: 22px;
+  }
+
+  .checkbox-container input[type="checkbox"]:checked::after {
+    top: 0px;
+    left: 7px;
+    width: 6px;
+    height: 15px;
+    border-width: 0 2px 2px 0;
+  }
+}
+@media (max-width: 512px) {
+  .checkbox-container input[type="checkbox"] {
+    width: 39px;
+    height: 24px;
+  }
+
+  .checkbox-container input[type="checkbox"]:checked::after {
+    top: 0px;
+    left: 7px;
+    width: 7px;
+    height: 16px;
+    border-width: 0 2px 2px 0;
+  }
+}
+@media (max-width: 375px) {
+  .checkbox-container input[type="checkbox"] {
+    width: 42px;
+    height: 21px;
+  }
+
+  .checkbox-container input[type="checkbox"]:checked::after {
+    top: -1px;
+    left: 6px;
+    width: 7px;
+    height: 15px;
+    border-width: 0 2px 2px 0;
+  }
+}
+
+#contactForm .btn {
+margin-top: 20px;
+background-color: #ff7f50;
+border: none;
+padding: 12px;
+color: #fff;
+font-size: 16px;
+border-radius: 4px;
+cursor: pointer;
+transition: background-color 0.3s;
+}
+#contactForm .btn:hover {
+background-color: #e76f3e;
+}
+
+#welcomeModal {
+display: none; 
+position: fixed;
+z-index: 10000;
+left: 0;
+top: 0;
+width: 100%;
+height: 100%;
+background-color: rgba(0,0,0,0.5);
+justify-content: center;
+align-items: center;
+animation: fadeIn 0.3s;
+}
+#welcomeModal .welcammodal-content {
+background-color: #fff;
+padding: 30px;
+border-radius: 8px;
+max-width: 400px;
+width: 90%;
+text-align: center;
+box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+#welcomeOk {
+padding: 12px 20px;
+font-size: 16px;
+background-color: #007BFF;
+color: #fff;
+border: none;
+border-radius: 4px;
+cursor: pointer;
+}
+#welcomeOk:hover {
+background-color: #0056b3;
+}
+.welcammodal.fade .welcammodal-dialog {
+  transition: transform 0.3s ease-out, opacity 0.3s ease-out;
+}
+.img-usluga {
+  width: 130%; 
+  height: auto; 
+  max-height: 200px; 
+  object-fit: cover; 
+  display: block;
+  margin: 0 -22px;
+  border-radius: 10px; 
+}
+
+.cards-wrapper {
+  display: block; 
+  width: 100%;
+}
+
+@media (min-width: 768px) {
+  .cards-wrapper {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between; 
+    flex-wrap: wrap; 
+  }
+  .cards {
+    flex: 1 1 30%; 
+    max-width: 30%; 
+    margin: 1%; 
+    box-sizing: border-box;
+  }
+}
+
+
+@media (max-width: 767px) {
+  .cards {
+    width: 100%;
+    margin-bottom: 20px;
+  }
+}
+
+
+.cards {
+  height: 100%;
+  background-color: rgba(247, 242, 236, 1);
+  border-radius: 15px;
+  padding: 15px;
+  text-align: center;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  transition: box-shadow 0.3s ease;
+}
+
+.cards:hover {
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+}
+
+.dot {
+  position: relative;
+  padding-left: 1.2em;
+  list-style: none;
+}
+
+.dot::before {
+  content: "•";
+  position: absolute;
+  left: 5px;
+  top: 0.1em;
+  color: currentColor;
+}
+
+.text-castom{
+  margin-right: 45%;
+}
+
+.disp{
+  display: none;
+}
